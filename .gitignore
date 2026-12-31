@@ -1,0 +1,11 @@
+# criado pelo instalar_site.py: o que nunca deve ir para o GitHub
+dados/ipma*/
+dados_brutos/
+fotos_originais/
+metadados/
+ipma_retirado_do_site/
+fotografias/
+sight/
+*.dat
+*.xlsx
+*.xls

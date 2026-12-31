@@ -1,0 +1,1316 @@
+{
+ "avarias": [
+  {
+   "local": "planalto",
+   "sensor": "Temperatura do ar",
+   "colunas": [
+    "TempAmb_Avg"
+   ],
+   "inicio": "2024-09-05 00:00:01",
+   "fim": "2024-10-14 00:00:00",
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Temperatura do ar",
+   "colunas": [
+    "TempAmb_Avg"
+   ],
+   "inicio": "2024-10-25 00:00:01",
+   "fim": "2024-12-21 00:00:00",
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Humidade relativa",
+   "colunas": [
+    "HumRel_Avg"
+   ],
+   "inicio": "2024-09-05 00:00:01",
+   "fim": "2024-10-14 00:00:00",
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Humidade relativa",
+   "colunas": [
+    "HumRel_Avg"
+   ],
+   "inicio": "2024-10-25 00:00:01",
+   "fim": "2024-12-21 00:00:00",
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Vento (velocidade, rajada e direção)",
+   "colunas": [
+    "VVento_AVG",
+    "DVento_AVG",
+    "Rajada"
+   ],
+   "inicio": "2026-02-02 00:00:01",
+   "fim": null,
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Precipitação",
+   "colunas": [
+    "Precip_Tot"
+   ],
+   "inicio": "2026-02-18 17:00:00",
+   "fim": "2026-12-01 00:00:00",
+   "horas": [
+    true,
+    false
+   ],
+   "motivo": ""
+  },
+  {
+   "local": "planalto",
+   "sensor": "Temperatura do ar",
+   "colunas": [
+    "TempAmb_Avg"
+   ],
+   "inicio": "2024-06-27 00:00:01",
+   "fim": "2024-06-28 00:00:00",
+   "horas": [
+    false,
+    false
+   ],
+   "motivo": ""
+  }
+ ],
+ "estacoes": {
+  "planalto": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,3354"
+      ],
+      [
+       "Longitude",
+       "-7,6058"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Intervalo entre registos",
+       "10 minutos"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Ecologia Funcional - Universidade de Coimbra"
+      ]
+     ]
+    ]
+   ],
+   "lat": 40.3354,
+   "lon": -7.6058
+  },
+  "lagoa_comprida": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,361885"
+      ],
+      [
+       "Longitude",
+       "-7,6282"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ],
+   "lat": 40.361885,
+   "lon": -7.6282
+  },
+  "manteigas": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Intervalo entre registos",
+       "10 minutos"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Câmara Municipal de Manteigas"
+      ]
+     ]
+    ]
+   ]
+  },
+  "nave_santo_antonio": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,314757"
+      ],
+      [
+       "Longitude",
+       "-7,58186"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ],
+   "lat": 40.314757,
+   "lon": -7.58186
+  },
+  "sao_lourenco_faias": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Intervalo entre registos",
+       "1 hora"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ]
+  },
+  "sao_lourenco_pinheiros": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Intervalo entre registos",
+       "1 hora"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ]
+  },
+  "tomst_cs05c": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,404458"
+      ],
+      [
+       "Longitude",
+       "-7,552809"
+      ],
+      [
+       "Altitude (m)",
+       "1020"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Cs05C"
+      ],
+      [
+       "Espécie da árvore",
+       "Castanea sativa"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.404458,
+   "lon": -7.552809,
+   "alt": 1020.0
+  },
+  "tomst_fs01c": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,404458"
+      ],
+      [
+       "Longitude",
+       "-7,552809"
+      ],
+      [
+       "Altitude (m)",
+       "1020"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Fs01C"
+      ],
+      [
+       "Espécie da árvore",
+       "Fagus sylvatica"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.404458,
+   "lon": -7.552809,
+   "alt": 1020.0
+  },
+  "tomst_pm07c": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,408239"
+      ],
+      [
+       "Longitude",
+       "-7,547741"
+      ],
+      [
+       "Altitude (m)",
+       "1040"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Pm07C"
+      ],
+      [
+       "Espécie da árvore",
+       "Pseudotsuga menziesii"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.408239,
+   "lon": -7.547741,
+   "alt": 1040.0
+  },
+  "tomst_pp01c": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,404458"
+      ],
+      [
+       "Longitude",
+       "-7,552809"
+      ],
+      [
+       "Altitude (m)",
+       "1020"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Pp01C"
+      ],
+      [
+       "Espécie da árvore",
+       "Pinus pinaster"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.404458,
+   "lon": -7.552809,
+   "alt": 1020.0
+  },
+  "tomst_qp05c": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,41228"
+      ],
+      [
+       "Longitude",
+       "-7,550712"
+      ],
+      [
+       "Altitude (m)",
+       "1180"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Qp05C"
+      ],
+      [
+       "Espécie da árvore",
+       "Quercus pyrenaica"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.41228,
+   "lon": -7.550712,
+   "alt": 1180.0
+  },
+  "tomst_fs01l": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,41277"
+      ],
+      [
+       "Longitude",
+       "-7,51129"
+      ],
+      [
+       "Altitude (m)",
+       "1166"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Fs01L"
+      ],
+      [
+       "Espécie da árvore",
+       "Fagus sylvatica"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.41277,
+   "lon": -7.51129,
+   "alt": 1166.0
+  },
+  "tomst_pp01l": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,41406"
+      ],
+      [
+       "Longitude",
+       "-7,51039"
+      ],
+      [
+       "Altitude (m)",
+       "1175"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Pp01L"
+      ],
+      [
+       "Espécie da árvore",
+       "Pinus pinaster"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.41406,
+   "lon": -7.51039,
+   "alt": 1175.0
+  },
+  "tomst_pm07m": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,389388"
+      ],
+      [
+       "Longitude",
+       "-7,53148"
+      ],
+      [
+       "Altitude (m)",
+       "990"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Pm07M"
+      ],
+      [
+       "Espécie da árvore",
+       "Pseudotsuga menziesii"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.389388,
+   "lon": -7.53148,
+   "alt": 990.0
+  },
+  "tomst_qp06m": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,38461"
+      ],
+      [
+       "Longitude",
+       "-7,540053"
+      ],
+      [
+       "Altitude (m)",
+       "910"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Qp06M"
+      ],
+      [
+       "Espécie da árvore",
+       "Quercus pyrenaica"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.38461,
+   "lon": -7.540053,
+   "alt": 910.0
+  },
+  "tomst_jc01cp": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,322508"
+      ],
+      [
+       "Longitude",
+       "-7,600955"
+      ],
+      [
+       "Altitude (m)",
+       "1850"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Jc01CP"
+      ],
+      [
+       "Espécie da árvore",
+       "Juniperus communis"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.322508,
+   "lon": -7.600955,
+   "alt": 1850.0
+  },
+  "tomst_jc01p": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,3356"
+      ],
+      [
+       "Longitude",
+       "-7,605902"
+      ],
+      [
+       "Altitude (m)",
+       "1890"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Jc01P"
+      ],
+      [
+       "Espécie da árvore",
+       "Juniperus communis"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.3356,
+   "lon": -7.605902,
+   "alt": 1890.0
+  },
+  "tomst_jc07s": {
+   "grupos": [
+    [
+     "Localização",
+     [
+      [
+       "Latitude",
+       "40,3399"
+      ],
+      [
+       "Longitude",
+       "-7,6158"
+      ],
+      [
+       "Altitude (m)",
+       "1854"
+      ]
+     ]
+    ],
+    [
+     "Equipamento",
+     [
+      [
+       "Registador (marca e modelo)",
+       "TOMST"
+      ],
+      [
+       "Hora do relógio",
+       "UTC"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Código da árvore",
+       "Jc07S"
+      ],
+      [
+       "Espécie da árvore",
+       "Juniperus communis"
+      ]
+     ]
+    ]
+   ],
+   "sensores": {
+    "titulos": [
+     "Sensor",
+     "Marca e modelo",
+     "Altura (m)"
+    ],
+    "linhas": [
+     [
+      "Temperatura do ar (15 cm)",
+      "TOMST",
+      "0,15"
+     ],
+     [
+      "Temperatura à superfície",
+      "TOMST",
+      "0"
+     ],
+     [
+      "Temperatura do solo (-6 cm)",
+      "TOMST",
+      "-0,06"
+     ],
+     [
+      "Humidade do solo",
+      "TOMST",
+      ""
+     ]
+    ]
+   },
+   "lat": 40.3399,
+   "lon": -7.6158,
+   "alt": 1854.0
+  }
+ },
+ "projeto": {
+  "nome do projeto": "REMONSTAR - Rede de monitorização climática e biológica na Serra da Estrela",
+  "entidade responsavel": "CEF - Universidade de Coimbra e CEG/IGOT - Universidade de Lisboa",
+  "email de contacto": "vieira@edu.ulisboa.pt",
+  "licenca": "CC BY 4.0",
+  "palavras-chave": "Clima; Alterações Climáticas; Ecossistemas; Montanha; Climatologia",
+  "limitacoes de uso": "Dados provisórios.",
+  "financiamento": "Fundação \"la Caixa\", BPI, Fundação para a Ciência e a Tecnologia"
+ },
+ "camaras": {
+  "camara_planalto": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Marca e modelo",
+       "HIKMICRO"
+      ],
+      [
+       "Resolução das fotografias",
+       "2304 x 1296"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ]
+  },
+  "camara_lagoa_comprida": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Resolução das fotografias",
+       "6144 x 3456"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ]
+  },
+  "camara_nave_santo_antonio": {
+   "grupos": [
+    [
+     "Equipamento",
+     [
+      [
+       "Resolução das fotografias",
+       "4000 x 3000"
+      ]
+     ]
+    ],
+    [
+     "Outros",
+     [
+      [
+       "Entidade responsável",
+       "Centro de Estudos Geográficos, IGOT - Universidade de Lisboa"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "avarias_camaras": [],
+ "autores": {},
+ "acertos": [
+  {
+   "local": "nave_santo_antonio",
+   "sensor": "Temperatura do ar",
+   "coluna": "Temp_Ar",
+   "inicio": "2024-06-27 08:08:00",
+   "fim": "2026-12-29 11:48:59",
+   "minutos": 60,
+   "motivo": "Nota de 30-12-2026. Logger programado em 27-06-2024 com a hora UTC do PC 1 h atrasada, o que se confirmou por fotografia do ecrã com hora conhecida e pelas leituras seguintes. Somados 60 min aos registos até à sincronização com UTC em 29-12-2026. Incerteza: alguns minutos."
+  },
+  {
+   "local": "nave_santo_antonio",
+   "sensor": "Temp. solo NSA",
+   "coluna": "Temp_Solo",
+   "inicio": "2025-10-03 14:09:00",
+   "fim": "2026-12-29 12:21:59",
+   "minutos": 60,
+   "motivo": "Nota de 30-12-2026. Logger certo desde 27-06-2024. Na leitura de 03-10-2025, o relógio ficou 1 h atrasado, o que se detetou pela sobreposição de registos e pela comparação com o logger do ar. Somados 60 min aos registos desde esse reinício até à sincronização com UTC em 29-12-2026. Incerteza: alguns minutos."
+  }
+ ]
+}
