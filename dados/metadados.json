@@ -120,11 +120,11 @@
    "colunas": [
     "HumRel_Avg"
    ],
-   "inicio": "2026-03-13 00:00:01",
-   "fim": "2026-03-23 00:00:00",
+   "inicio": "2026-03-13 16:00:00",
+   "fim": "2026-03-21 12:50:00",
    "horas": [
-    false,
-    false
+    true,
+    true
    ],
    "motivo": ""
   }
